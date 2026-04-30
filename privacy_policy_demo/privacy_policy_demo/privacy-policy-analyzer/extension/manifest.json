@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Privacy Policy Analyzer",
+  "version": "1.0.0",
+  "description": "Sends visible text from the active tab to your Privacy Policy Analyzer API for summary and risk scoring.",
+  "action": {
+    "default_title": "Analyze this page",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "https://*/*"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
